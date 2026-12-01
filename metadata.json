@@ -1,0 +1,6 @@
+{
+  "name": "AccessVision AI",
+  "description": "Real-time multilingual assistive vision companion for visually impaired users with obstacle warnings, text reading, facial expression recognition, color detection, and instant voice guidance.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
